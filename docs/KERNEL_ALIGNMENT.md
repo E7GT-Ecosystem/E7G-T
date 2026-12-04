@@ -1,3 +1,7 @@
+> **GGM-first development direction — E7-ECO-DIR-2026-12-04.GGM1.** Read [GGM alignment](../docs/GGM_ALIGNMENT.md), [native build map](../docs/GGM_BUILD_MAP.md) and [receiving-AI handoff](../handoffs/GGM_NEXT_AI.md). The geometry-native development objective governs new work; E7G-T v0.15 and existing source/proof/edition/licence commitments remain unchanged. Historical planning below is superseded only where incompatible. Authorised GGM source review is required; do not disclose private research or claim native conformance from conventional code.
+
+---
+
 # E7G-T source-repository alignment
 
 Direction: `E7-ECO-DIR-2026-09-15.1`  
